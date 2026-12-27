@@ -1,73 +1,73 @@
 programme,announced,project,ticker,ticker_now,locked,first_day,first_day_close_usdt,last_price_usdt,change_percent,traded_on_binance,left_binance,notice
-launchpool,2026-03-02,Opinion,OPN,,"BNB, USDC, U, USD1",2026-03-05,0.3675,0.0228,-93.8,yes,,https://www.binance.com/en/support/announcement/detail/d5810276f8c44fa7ade2b93746cd6a0a
-launchpool,2025-10-31,Kite,KITE,,"BNB, FDUSD, USDC",2025-11-03,0.0774,0.0633,-18.2,yes,,https://www.binance.com/en/support/announcement/detail/48da65d095eb44e093d856948552c402
-launchpool,2025-05-22,Huma Finance,HUMA,,"BNB, FDUSD, USDC",2025-05-26,0.06693,0.0051,-92.4,yes,,https://www.binance.com/en/support/announcement/515c45c283ea44c59b7f4623a3512666
-launchpool,2025-05-05,Space and Time,SXT,,"BNB, FDUSD, USDC",2025-05-08,0.1454,0.00677,-95.3,yes,,https://www.binance.com/en/support/announcement/detail/7d695afee5c14c789dd8accb05cda42a
-launchpool,2025-04-17,Initia,INIT,,"BNB, FDUSD, USDC",2025-04-24,0.7548,0.26715,-64.6,yes,,https://www.binance.com/en/support/announcement/detail/c288d0d677304b9e9246eceae0237ff3
-launchpool,2025-04-10,WalletConnect,WCT,,"BNB, FDUSD, USDC",2025-04-15,0.2851,0.02291,-92.0,yes,,https://www.binance.com/en/support/announcement/detail/5a1eedebf6e54c418c326e44df8775b2
-launchpool,2025-03-27,GUNZ,GUN,,"BNB, FDUSD, USDC",2025-03-31,0.07752,0.001103,-98.6,yes,,https://www.binance.com/en/support/announcement/detail/d9d307783a144d9b81772bc690454ba3
-launchpool,2025-03-20,Nillion,NIL,,"BNB, FDUSD, USDC",2025-03-24,0.727,0.03484,-95.2,yes,,https://www.binance.com/en/support/announcement/detail/2608d3a348a44a33b04a133b90d45dc2
-launchpool,2025-02-25,RedStone,RED,,,2025-02-28,0.4,0.08185,-79.5,yes,,https://www.binance.com/en/support/announcement/detail/5e1eb05676a0492f889db144b46d439b
-launchpool,2024-12-23,BIO Protocol,BIO,,"BNB, FDUSD",2025-01-03,0.8144,0.01264,-98.4,yes,,https://www.binance.com/en/support/announcement/f4717985d5d549c8adf284ef4fbd9107
-launchpool,2024-12-13,Vana,VANA,,"BNB, FDUSD",2024-12-16,34.401,0.637,-98.1,yes,,https://www.binance.com/en/support/announcement/f6c4a4567f5c42d2b0f632bfcdf89093
-launchpool,2024-11-14,Usual,USUAL,,,2024-11-19,0.2852,0.01004,-96.5,yes,,https://www.binance.com/en/support/announcement/7c4bf0dac2de4842984fc7c066204b05
-launchpool,2024-10-08,Scroll,SCR,,,2024-10-11,1.13,0.01672,-98.5,yes,,https://www.binance.com/en/support/announcement/22df1ba38f4a4033924a1adecf93735e
-launchpool,2024-09-13,Catizen,CATI,,"BNB, FDUSD",2024-09-20,0.9112,0.05039,-94.5,yes,,https://www.binance.com/en/support/announcement/03b4921a44644da2880a290c0e254140
-launchpool,2024-09-12,Hamster Kombat,HMSTR,,,2024-09-26,0.00649,0.0000993,-98.5,yes,,https://www.binance.com/en/support/announcement/4ff1ed79c8e44acfba1d8f4e5a23dd64
-launchpool,2024-08-20,Dogs,DOGS,,"BNB, FDUSD",2024-08-26,0.0012212,0.00002229,-98.2,yes,,https://www.binance.com/en/support/announcement/fc967d5825774984829b96943a42fadf
-launchpool,2024-08-13,Toncoin,TON,GRAM,"BNB, FDUSD, TON",2024-08-08,6.218,0.729,-88.3,yes,,https://www.binance.com/en/support/announcement/94400db7b1934344aadf944166015715
-launchpool,2024-06-06,io.net,IO,,"BNB, FDUSD",2024-06-11,4.169,0.0727,-98.3,yes,,https://www.binance.com/en/support/announcement/6556e3b5aae54c76adb0fd267b105a15
-launchpool,2024-05-09,Notcoin,NOT,,"BNB, FDUSD",2024-05-16,0.007619,0.000293,-96.2,yes,,https://www.binance.com/en/support/announcement/b78921ecf7c94e50973850fc47f497b9
-launchpool,2024-04-23,Renzo,REZ,,"BNB, FDUSD",2024-04-30,0.16,0.002361,-98.5,yes,,https://www.binance.com/en/support/announcement/b1e64410cc9c4ab29687392f5581a61b
-launchpool,2024-04-12,Omni Network,OMNI,NOM,"BNB, FDUSD",2024-04-17,27.14,0.0711,-99.7,yes,,https://www.binance.com/en/support/announcement/3954d04933da443ab539ca38616013de
-launchpool,2024-04-04,Saga,SAGA,,"BNB, FDUSD",2024-04-09,6.5562,0.01049,-99.8,yes,,https://www.binance.com/en/support/announcement/22674210af2b4d35b7ddc62c243d66fa
+launchpool,2026-03-02,Opinion,OPN,,"BNB, USDC, U, USD1",2026-03-05,0.3675,0.0225,-93.9,yes,,https://www.binance.com/en/support/announcement/detail/d5810276f8c44fa7ade2b93746cd6a0a
+launchpool,2025-10-31,Kite,KITE,,"BNB, FDUSD, USDC",2025-11-03,0.0774,0.0639,-17.4,yes,,https://www.binance.com/en/support/announcement/detail/48da65d095eb44e093d856948552c402
+launchpool,2025-05-22,Huma Finance,HUMA,,"BNB, FDUSD, USDC",2025-05-26,0.06693,0.00522,-92.2,yes,,https://www.binance.com/en/support/announcement/515c45c283ea44c59b7f4623a3512666
+launchpool,2025-05-05,Space and Time,SXT,,"BNB, FDUSD, USDC",2025-05-08,0.1454,0.00658,-95.5,yes,,https://www.binance.com/en/support/announcement/detail/7d695afee5c14c789dd8accb05cda42a
+launchpool,2025-04-17,Initia,INIT,,"BNB, FDUSD, USDC",2025-04-24,0.7548,0.25508,-66.2,yes,,https://www.binance.com/en/support/announcement/detail/c288d0d677304b9e9246eceae0237ff3
+launchpool,2025-04-10,WalletConnect,WCT,,"BNB, FDUSD, USDC",2025-04-15,0.2851,0.0226,-92.1,yes,,https://www.binance.com/en/support/announcement/detail/5a1eedebf6e54c418c326e44df8775b2
+launchpool,2025-03-27,GUNZ,GUN,,"BNB, FDUSD, USDC",2025-03-31,0.07752,0.001114,-98.6,yes,,https://www.binance.com/en/support/announcement/detail/d9d307783a144d9b81772bc690454ba3
+launchpool,2025-03-20,Nillion,NIL,,"BNB, FDUSD, USDC",2025-03-24,0.727,0.03487,-95.2,yes,,https://www.binance.com/en/support/announcement/detail/2608d3a348a44a33b04a133b90d45dc2
+launchpool,2025-02-25,RedStone,RED,,,2025-02-28,0.4,0.0816,-79.6,yes,,https://www.binance.com/en/support/announcement/detail/5e1eb05676a0492f889db144b46d439b
+launchpool,2024-12-23,BIO Protocol,BIO,,"BNB, FDUSD",2025-01-03,0.8144,0.01278,-98.4,yes,,https://www.binance.com/en/support/announcement/f4717985d5d549c8adf284ef4fbd9107
+launchpool,2024-12-13,Vana,VANA,,"BNB, FDUSD",2024-12-16,34.401,0.623,-98.2,yes,,https://www.binance.com/en/support/announcement/f6c4a4567f5c42d2b0f632bfcdf89093
+launchpool,2024-11-14,Usual,USUAL,,,2024-11-19,0.2852,0.01013,-96.4,yes,,https://www.binance.com/en/support/announcement/7c4bf0dac2de4842984fc7c066204b05
+launchpool,2024-10-08,Scroll,SCR,,,2024-10-11,1.13,0.01619,-98.6,yes,,https://www.binance.com/en/support/announcement/22df1ba38f4a4033924a1adecf93735e
+launchpool,2024-09-13,Catizen,CATI,,"BNB, FDUSD",2024-09-20,0.9112,0.0441,-95.2,yes,,https://www.binance.com/en/support/announcement/03b4921a44644da2880a290c0e254140
+launchpool,2024-09-12,Hamster Kombat,HMSTR,,,2024-09-26,0.00649,0.0001007,-98.4,yes,,https://www.binance.com/en/support/announcement/4ff1ed79c8e44acfba1d8f4e5a23dd64
+launchpool,2024-08-20,Dogs,DOGS,,"BNB, FDUSD",2024-08-26,0.0012212,0.00002179,-98.2,yes,,https://www.binance.com/en/support/announcement/fc967d5825774984829b96943a42fadf
+launchpool,2024-08-13,Toncoin,TON,GRAM,"BNB, FDUSD, TON",2024-08-08,6.218,0.72,-88.4,yes,,https://www.binance.com/en/support/announcement/94400db7b1934344aadf944166015715
+launchpool,2024-06-06,io.net,IO,,"BNB, FDUSD",2024-06-11,4.169,0.07,-98.3,yes,,https://www.binance.com/en/support/announcement/6556e3b5aae54c76adb0fd267b105a15
+launchpool,2024-05-09,Notcoin,NOT,,"BNB, FDUSD",2024-05-16,0.007619,0.000294,-96.1,yes,,https://www.binance.com/en/support/announcement/b78921ecf7c94e50973850fc47f497b9
+launchpool,2024-04-23,Renzo,REZ,,"BNB, FDUSD",2024-04-30,0.16,0.002326,-98.5,yes,,https://www.binance.com/en/support/announcement/b1e64410cc9c4ab29687392f5581a61b
+launchpool,2024-04-12,Omni Network,OMNI,NOM,"BNB, FDUSD",2024-04-17,27.14,0.0714,-99.7,yes,,https://www.binance.com/en/support/announcement/3954d04933da443ab539ca38616013de
+launchpool,2024-04-04,Saga,SAGA,,"BNB, FDUSD",2024-04-09,6.5562,0.01029,-99.8,yes,,https://www.binance.com/en/support/announcement/22674210af2b4d35b7ddc62c243d66fa
 launchpool,2024-03-29,Ethena,ENA,,"BNB, FDUSD",2024-04-02,0.775,0.1281,-83.5,yes,,https://www.binance.com/en/support/announcement/6c216f219f0e42adb1849759dee3fbd9
-launchpool,2024-03-12,ether.fi,ETHFI,,"BNB, FDUSD",2024-03-18,3.12,0.3486,-88.8,yes,,https://www.binance.com/en/support/announcement/043436c6551d4f67bf1565a253039b39
-launchpool,2024-03-06,Aevo,AEVO,,"BNB, FDUSD",2024-03-13,3.25,0.01463,-99.5,yes,,https://www.binance.com/en/support/announcement/3ff4cb81f21346a4a6b1c966e0b797f0
-launchpool,2024-02-21,Portal,PORTAL,,"BNB, FDUSD",2024-02-29,2.398,0.01513,-99.4,yes,,https://www.binance.com/en/support/announcement/0620f90f55f2420b89158808380b6c9d
-launchpool,2024-02-08,Pixels,PIXEL,,"BNB, FDUSD",2024-02-19,0.5475,0.00242,-99.6,yes,,https://www.binance.com/en/support/announcement/c055fa89dda84402b7b662f13b80fffe
-launchpool,2024-01-17,AltLayer,ALT,,"BNB, FDUSD",2024-01-25,0.32267,0.00386,-98.8,yes,,https://www.binance.com/en/support/announcement/8415d71c5cce481fb8bdec3651972366
-launchpool,2024-01-15,Manta,MANTA,,"BNB, FDUSD",2024-01-18,2.17085,0.03086,-98.6,yes,,https://www.binance.com/en/support/announcement/d408406a0b594b2d82206f7ea9ca60bc
-launchpool,2024-01-03,Xai,XAI,,"BNB, FDUSD, TUSD",2024-01-09,0.601,0.0044,-99.3,yes,,https://www.binance.com/en/support/announcement/dae94618815044679412f00409625d0a
+launchpool,2024-03-12,ether.fi,ETHFI,,"BNB, FDUSD",2024-03-18,3.12,0.3423,-89.0,yes,,https://www.binance.com/en/support/announcement/043436c6551d4f67bf1565a253039b39
+launchpool,2024-03-06,Aevo,AEVO,,"BNB, FDUSD",2024-03-13,3.25,0.01506,-99.5,yes,,https://www.binance.com/en/support/announcement/3ff4cb81f21346a4a6b1c966e0b797f0
+launchpool,2024-02-21,Portal,PORTAL,,"BNB, FDUSD",2024-02-29,2.398,0.01496,-99.4,yes,,https://www.binance.com/en/support/announcement/0620f90f55f2420b89158808380b6c9d
+launchpool,2024-02-08,Pixels,PIXEL,,"BNB, FDUSD",2024-02-19,0.5475,0.00261,-99.5,yes,,https://www.binance.com/en/support/announcement/c055fa89dda84402b7b662f13b80fffe
+launchpool,2024-01-17,AltLayer,ALT,,"BNB, FDUSD",2024-01-25,0.32267,0.00393,-98.8,yes,,https://www.binance.com/en/support/announcement/8415d71c5cce481fb8bdec3651972366
+launchpool,2024-01-15,Manta,MANTA,,"BNB, FDUSD",2024-01-18,2.17085,0.0308,-98.6,yes,,https://www.binance.com/en/support/announcement/d408406a0b594b2d82206f7ea9ca60bc
+launchpool,2024-01-03,Xai,XAI,,"BNB, FDUSD, TUSD",2024-01-09,0.601,0.00458,-99.2,yes,,https://www.binance.com/en/support/announcement/dae94618815044679412f00409625d0a
 launchpool,2023-12-26,Sleepless AI,AI,,"BNB, FDUSD, TUSD",2024-01-04,1.23994,0.01,-99.2,yes,,https://www.binance.com/en/support/announcement/1c5f644e22b44e0f90404e0aea216525
 launchpool,2023-12-19,NFPrompt,NFP,,"BNB, FDUSD, TUSD",2023-12-27,1.15361,0.00181,-99.8,no,2026-07-10,https://www.binance.com/en/support/announcement/a5cb4da2b55b401fb0a9c32ca15e9ebd
 launchpool,2023-12-11,Fusionist,ACE,,"BNB, FDUSD",2023-12-18,13.876,0.0609,-99.6,yes,,https://www.binance.com/en/support/announcement/2cb7b8a617b548e5b765bcb0f3beb680
-launchpool,2023-10-27,Memecoin,MEME,,"BNB, TUSD, FDUSD",2023-11-03,0.026208,0.000367,-98.6,yes,,https://www.binance.com/en/support/announcement/90ccca2c5d6946ef9439dae41a517578
+launchpool,2023-10-27,Memecoin,MEME,,"BNB, TUSD, FDUSD",2023-11-03,0.026208,0.000369,-98.6,yes,,https://www.binance.com/en/support/announcement/90ccca2c5d6946ef9439dae41a517578
 launchpool,2023-10-10,Neutron,NTRN,,"BNB, TUSD, FDUSD",2023-10-10,0.3823,0.0016,-99.6,no,2026-04-01,https://www.binance.com/en/support/announcement/ae2def9640ef49c1979e1d995d32cd77
-launchpool,2023-08-01,Sei,SEI,,"BNB, TUSD, FDUSD",2023-08-15,0.1789,0.03063,-82.9,yes,,https://www.binance.com/en/support/announcement/b1d3b4df9cb34f679783a4fdb891f643
+launchpool,2023-08-01,Sei,SEI,,"BNB, TUSD, FDUSD",2023-08-15,0.1789,0.03019,-83.1,yes,,https://www.binance.com/en/support/announcement/b1d3b4df9cb34f679783a4fdb891f643
 launchpool,2023-08-01,CyberConnect,CYBER,,"BNB, TUSD, FDUSD",2023-08-15,4.687,0.16,-96.6,yes,,https://www.binance.com/en/support/announcement/7d1f62e7483d406584a754a38094358a
-launchpool,2023-07-03,Pendle,PENDLE,,"BNB, TUSD",2023-07-03,0.854,0.95,11.2,yes,,https://www.binance.com/en/support/announcement/8baee8ca20d64074ba503aa3963e952e
-launchpool,2023-06-13,Maverick Protocol,MAV,,"BNB, TUSD",2023-06-28,0.5228,0.00567,-98.9,yes,,https://www.binance.com/en/support/announcement/a28d005ed545464cbb9a3661c26e6b38
-launchpool,2023-04-30,Sui,SUI,,"BNB, TUSD",2023-05-03,1.4016,0.5717,-59.2,yes,,https://www.binance.com/en/support/announcement/f76980d5d5e54d80b1348fd446e8f5d3
+launchpool,2023-07-03,Pendle,PENDLE,,"BNB, TUSD",2023-07-03,0.854,0.96,12.4,yes,,https://www.binance.com/en/support/announcement/8baee8ca20d64074ba503aa3963e952e
+launchpool,2023-06-13,Maverick Protocol,MAV,,"BNB, TUSD",2023-06-28,0.5228,0.0056,-98.9,yes,,https://www.binance.com/en/support/announcement/a28d005ed545464cbb9a3661c26e6b38
+launchpool,2023-04-30,Sui,SUI,,"BNB, TUSD",2023-05-03,1.4016,0.5648,-59.7,yes,,https://www.binance.com/en/support/announcement/f76980d5d5e54d80b1348fd446e8f5d3
 launchpool,2023-03-30,Radiant Capital,RDNT,,"BNB, TUSD",2023-03-30,0.3894,0.00328,-99.2,no,2026-04-01,https://www.binance.com/en/support/announcement/5a2799614fe74897aa1c77d1100805c6
 launchpool,2022-10-31,Hashflow,HFT,,"BNB, BUSD",2022-11-07,1.0307,0.00711,-99.3,no,2026-08-17,https://www.binance.com/en/support/announcement/73d44e64598c446cb4ec2f83b776c2f0
-launchpool,2022-04-28,Project Galaxy,GAL,G,"BNB, BUSD, CAKE",2022-05-05,17.38,0.1506,-99.1,yes,,https://www.binance.com/en/support/announcement/ea7c702d59a84dc29e2ed7ab3ad24c38
+launchpool,2022-04-28,Project Galaxy,GAL,G,"BNB, BUSD, CAKE",2022-05-05,17.38,0.1488,-99.1,yes,,https://www.binance.com/en/support/announcement/ea7c702d59a84dc29e2ed7ab3ad24c38
 launchpool,2022-01-25,Anchor Protocol,ANC,,"BNB, LUNA, BUSD",2022-01-25,1.619,0.03151,-98.1,no,2023-02-27,https://www.binance.com/en/support/announcement/5faa6bc0dad5445a9bb0d431872ada91
 launchpool,2021-12-17,Highstreet,HIGH,,"BNB, BUSD",2021-12-17,19.49,0.034,-99.8,no,2026-06-19,https://www.binance.com/en/support/announcement/48ad3adac7c145758c789af7f3f4d2f5
-launchpool,2021-12-02,Merit Circle,MC,BEAMX,"BNB, MC, BUSD",2021-12-02,9.33,0.3266,-96.5,yes,,https://www.binance.com/en/support/announcement/abb604b11bc94a1291b463ba22e07cea
-launchpool,2021-11-26,Santos FC Fan Token,SANTOS,,"BNB, BUSD",2021-12-01,10.41,0.27,-97.4,yes,,https://www.binance.com/en/support/announcement/75b743ac71ea44be8eb5cac9848b859a
-launchpool,2021-11-15,BENQI,QI,,"BNB, AVAX, BUSD",2021-11-15,0.2119,0.001399,-99.3,yes,,https://www.binance.com/en/support/announcement/b1ed4c326ca8403793a9cfbec11eb3f4
-launchpool,2021-11-10,Manchester City Fan Token,CITY,,"BNB, CHZ, BUSD",2021-11-10,16.36,0.186,-98.9,yes,,https://www.binance.com/en/support/announcement/fbc8651b81304e6196a3afa5b209614e
+launchpool,2021-12-02,Merit Circle,MC,BEAMX,"BNB, MC, BUSD",2021-12-02,9.33,0.3351,-96.4,yes,,https://www.binance.com/en/support/announcement/abb604b11bc94a1291b463ba22e07cea
+launchpool,2021-11-26,Santos FC Fan Token,SANTOS,,"BNB, BUSD",2021-12-01,10.41,0.269,-97.4,yes,,https://www.binance.com/en/support/announcement/75b743ac71ea44be8eb5cac9848b859a
+launchpool,2021-11-15,BENQI,QI,,"BNB, AVAX, BUSD",2021-11-15,0.2119,0.001397,-99.3,yes,,https://www.binance.com/en/support/announcement/b1ed4c326ca8403793a9cfbec11eb3f4
+launchpool,2021-11-10,Manchester City Fan Token,CITY,,"BNB, CHZ, BUSD",2021-11-10,16.36,0.189,-98.8,yes,,https://www.binance.com/en/support/announcement/fbc8651b81304e6196a3afa5b209614e
 launchpool,2021-10-28,Mines of Dalarnia,DAR,D,"BNB, BUSD",2021-11-04,3.30427,0.00461,-99.9,no,2026-06-19,https://www.binance.com/en/support/announcement/28c68286fe9340cd97740774b4e13af9
 launchpool,2021-08-19,Mobox,MBOX,,"BNB, MBOX, BUSD",2021-08-19,4.674,0.0021,-99.96,no,2026-06-19,https://www.binance.com/en/support/announcement/3e99653fbe67405fb69e1b6d5b93bb06
-launchpool,2021-06-24,Klaytn,KLAY,KAIA,"BNB, BUSD",2021-06-24,1.0157,0.02662,-97.4,yes,,https://www.binance.com/en/support/announcement/2717f4e91d5a476493ba5380f12f8ebc
+launchpool,2021-06-24,Klaytn,KLAY,KAIA,"BNB, BUSD",2021-06-24,1.0157,0.0262,-97.4,yes,,https://www.binance.com/en/support/announcement/2717f4e91d5a476493ba5380f12f8ebc
 launchpool,2021-06-01,Automata,ATA,,"BNB, BUSD, DOT",2021-06-07,1.51209,0.0012,-99.9,no,2026-05-27,https://www.binance.com/en/support/announcement/aff3429ff6c74775b4e20fc23377f142
-launchpool,2021-04-06,Alien Worlds,TLM,,"BNB, BUSD",2021-04-13,0.7269,0.000739,-99.9,yes,,https://www.binance.com/en/support/announcement/8d10c09ef69e4287ba01d8840178fcfd
-launchpool,2021-03-09,My Neighbor Alice,ALICE,,"BNB, BUSD, CHR",2021-03-15,20.7403,0.0823,-99.6,yes,,https://www.binance.com/en/support/announcement/35c213a6b14f40d1a14376bfe9f417b1
-launchpool,2021-02-18,DODO,DODO,,"BNB, BETH, BUSD",2021-02-19,6.225,0.03633,-99.4,yes,,https://www.binance.com/en/support/announcement/020710be61de4e259b1420c59b790c2d
+launchpool,2021-04-06,Alien Worlds,TLM,,"BNB, BUSD",2021-04-13,0.7269,0.000728,-99.9,yes,,https://www.binance.com/en/support/announcement/8d10c09ef69e4287ba01d8840178fcfd
+launchpool,2021-03-09,My Neighbor Alice,ALICE,,"BNB, BUSD, CHR",2021-03-15,20.7403,0.0821,-99.6,yes,,https://www.binance.com/en/support/announcement/35c213a6b14f40d1a14376bfe9f417b1
+launchpool,2021-02-18,DODO,DODO,,"BNB, BETH, BUSD",2021-02-19,6.225,0.03572,-99.4,yes,,https://www.binance.com/en/support/announcement/020710be61de4e259b1420c59b790c2d
 launchpool,2021-01-28,Litentry,LIT,HEI,"BNB, BUSD, DOT",2021-02-04,3.0605,0.0092,-99.7,no,2026-12-22,https://www.binance.com/en/support/announcement/2f63e7cee26b4560968c7eddf6297edb
 launchpool,2021-01-07,Bitcoin Standard Hashrate Token,BTCST,,"BNB, BUSD, BTC",2021-01-13,62.75,5.35,-91.5,no,2022-12-22,https://www.binance.com/en/support/announcement/ccc3db0c88734132b07ce4c2e02cf973
-launchpool,2020-12-23,"OG, Atlético de Madrid and AS Roma fan tokens",OG,,"BNB, BUSD, CHZ",2020-12-30,8.926,1.538,-82.8,yes,,https://www.binance.com/en/support/announcement/2d09f64f2f9649ae93c111fc0096b361
-launchpool,2020-12-23,"OG, Atlético de Madrid and AS Roma fan tokens",ATM,,"BNB, BUSD, CHZ",2020-12-30,10.81,0.685,-93.7,yes,,https://www.binance.com/en/support/announcement/2d09f64f2f9649ae93c111fc0096b361
-launchpool,2020-12-23,"OG, Atlético de Madrid and AS Roma fan tokens",ASR,,"BNB, BUSD, CHZ",2020-12-30,9.599,0.532,-94.5,yes,,https://www.binance.com/en/support/announcement/2d09f64f2f9649ae93c111fc0096b361
+launchpool,2020-12-23,"OG, Atlético de Madrid and AS Roma fan tokens",OG,,"BNB, BUSD, CHZ",2020-12-30,8.926,1.532,-82.8,yes,,https://www.binance.com/en/support/announcement/2d09f64f2f9649ae93c111fc0096b361
+launchpool,2020-12-23,"OG, Atlético de Madrid and AS Roma fan tokens",ATM,,"BNB, BUSD, CHZ",2020-12-30,10.81,0.692,-93.6,yes,,https://www.binance.com/en/support/announcement/2d09f64f2f9649ae93c111fc0096b361
+launchpool,2020-12-23,"OG, Atlético de Madrid and AS Roma fan tokens",ASR,,"BNB, BUSD, CHZ",2020-12-30,9.599,0.536,-94.4,yes,,https://www.binance.com/en/support/announcement/2d09f64f2f9649ae93c111fc0096b361
 launchpool,2020-12-22,Reef Finance,REEF,,"BNB, BUSD, DOT",2020-12-29,0.023487,0.000688,-97.1,no,2024-08-26,https://www.binance.com/en/support/announcement/fcf9a1563a0345869bf1898c888cc4ce
 launchpool,2020-12-14,Juventus and Paris Saint-Germain fan tokens,JUV,,"BNB, BUSD, CHZ",2020-12-21,25.2,0.189,-99.3,yes,,https://www.binance.com/en/support/announcement/7aa2c0949f0244c8a9f51bef80143b0c
-launchpool,2020-12-14,Juventus and Paris Saint-Germain fan tokens,PSG,,"BNB, BUSD, CHZ",2020-12-21,29.936,0.244,-99.2,yes,,https://www.binance.com/en/support/announcement/7aa2c0949f0244c8a9f51bef80143b0c
+launchpool,2020-12-14,Juventus and Paris Saint-Germain fan tokens,PSG,,"BNB, BUSD, CHZ",2020-12-21,29.936,0.264,-99.1,yes,,https://www.binance.com/en/support/announcement/7aa2c0949f0244c8a9f51bef80143b0c
 launchpool,2020-11-13,Unifi Protocol DAO,UNFI,,"BNB, BUSD, ETH",2020-11-19,3.9761,1.341,-66.3,no,2024-11-06,https://www.binance.com/en/support/announcement/c1d9156771ac4b519db015ca6eff3973
 launchpool,2020-11-02,Hard Protocol,HARD,,"BNB, BUSD, KAVA",2020-11-06,0.844,0.0095,-98.9,no,2025-04-16,https://www.binance.com/en/support/announcement/039dc84994d74e498305c1b1b74b7c17
-launchpool,2020-10-22,CertiK,CTK,,"BNB, BUSD, CTK",2020-10-27,1.3644,0.0625,-95.4,yes,,https://www.binance.com/en/support/announcement/11ac4e42fde644f4a2ee0c358b689679
+launchpool,2020-10-22,CertiK,CTK,,"BNB, BUSD, CTK",2020-10-27,1.3644,0.0632,-95.4,yes,,https://www.binance.com/en/support/announcement/11ac4e42fde644f4a2ee0c358b689679
 launchpool,2020-09-29,Alpha Finance Lab,ALPHA,,,2020-10-10,0.05161,0.0097,-81.2,no,2025-07-04,https://www.binance.com/en/support/announcement/44788a90eb204201ae7f4cecb5cfc733
-launchpool,2020-09-28,Venus,XVS,,"BNB, BUSD, SXP",2020-10-06,3.46,2.329,-32.7,yes,,https://www.binance.com/en/support/announcement/6d7ec713ae0c40c08cc3cfd9a8fd907a
+launchpool,2020-09-28,Venus,XVS,,"BNB, BUSD, SXP",2020-10-06,3.46,2.283,-34.0,yes,,https://www.binance.com/en/support/announcement/6d7ec713ae0c40c08cc3cfd9a8fd907a
 launchpool,2020-09-23,Flamingo,FLM,,"BNB, BUSD",2020-09-28,0.953,0.0167,-98.2,no,2025-11-12,https://www.binance.com/en/support/announcement/fc0f0887467444b099f8cc45300ec682
 launchpool,2020-09-14,Wing,WING,,"BNB, BUSD, ONT",2020-09-16,92.496,0.326,-99.6,no,2025-05-02,https://www.binance.com/en/support/articles/2f57ec37dc2a4cc99a3dd817a3f1c37b
-launchpool,2020-09-06,Bella Protocol,BEL,,"BNB, BUSD, ARPA",2020-09-15,6.2073,0.0739,-98.8,yes,,https://www.binance.com/en/support/articles/372ac176ec224df7bb53654861555ac3
+launchpool,2020-09-06,Bella Protocol,BEL,,"BNB, BUSD, ARPA",2020-09-15,6.2073,0.0785,-98.7,yes,,https://www.binance.com/en/support/articles/372ac176ec224df7bb53654861555ac3
